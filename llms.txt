@@ -24,7 +24,7 @@ Safety Tool Chart lines up the specs that matter (class, capacity, length, conne
 ## Totals
 
 - 156 product rows across 7 charts, 12 brands in all.
-- 129 rows show a live retailer price; 27 show an editorial price band.
+- 130 rows show a live retailer price; 26 show an editorial price band.
 
 ## Sources policy
 
@@ -39,7 +39,7 @@ Reference only — not training and not a substitute for the manufacturer’s in
 
 ## Data freshness
 
-Data last checked 2026-11-25.
+Data last checked 2026-12-25.
 
 ## Optional
 
