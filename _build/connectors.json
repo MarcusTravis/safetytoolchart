@@ -298,14 +298,14 @@
     "material": "Steel",
     "sizes": null,
     "features": "Self-locking steel carabiner for attaching lanyards or lifelines to anchorages.",
-    "price_usd": null,
-    "price_source": null,
-    "price_url": null,
-    "price_checked": null,
-    "price_scale": "$",
+    "price_usd": 39.99,
+    "price_source": "PaulB Hardware",
+    "price_url": "https://paulbhardware.com/steel-self-locking-3-4-in-opening-gate-carabiner-a100301",
+    "price_checked": "2026-12-25",
+    "price_scale": null,
     "product_url": null,
     "spec_url": "https://www.lawsonproducts.com/products/a100301-3-4in-gate-opening-steel-self-locking-carabiner-3600lb-gate-1648153",
-    "notes": "Gate opening 3/4 in; 5,000 lb load limit; weight 0.52 lb. Standards and weight from the Lawson Products listing. The earlier Heyden Supply page now returns 404. No in-stock public price was confirmed on Dec 25, 2026 (Lawson hides prices behind login; Acme Tools and Northern Tool showed the item unavailable), so a band is shown."
+    "notes": "Gate opening 3/4 in; 5,000 lb load limit; weight 0.52 lb. Standards and weight from the Lawson Products listing. The earlier Heyden Supply page now returns 404. Price is from PaulB Hardware, which marks the item in stock but in-store pickup only."
   },
   {
     "id": "werner-a100303",

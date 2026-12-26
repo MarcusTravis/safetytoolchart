@@ -113,7 +113,7 @@ Malta Dynamics | Anchor straps A6400 | Concrete anchor strap |  |  |  | $6.99 | 
 Malta Dynamics | Anchors A8000 | Wood truss anchor |  |  |  | $88.99 | https://maltadynamics.com/products/truss-anchor
 Guardian | Beamer 00215 | Beam trolley | OSHA 1910.140, OSHA 1926.502, ANSI Z359.18-2017 |  |  | $741.18 | https://guardianfall.com/product/00215
 Guardian | Cross arm strap 01640 | Cross-arm strap | OSHA 1910.140, OSHA 1926.502, ANSI Z359.18-2017 |  | 130-420 | $23.3 | https://guardianfall.com/product/cross-arm-strap/01640
-Guardian | Cross arm strap 01620 | Cross-arm strap | OSHA 1910, OSHA 1926.502, ANSI Z359.1/18, ANSI A10.32 |  | 130-420 | $23.5 | https://guardianfall.com/product/cross-arm-strap/01620
+Guardian | Cross arm strap 01620 | Cross-arm strap | OSHA 1910.140, OSHA 1926.502, ANSI Z359.18-2017 |  | 130-420 | $23.5 | https://guardianfall.com/product/cross-arm-strap/01620
 3M DBI-SALA | Concrete anchors 2104560 | Concrete D-bolt | OSHA 1910.140, OSHA 1926.502 |  | 310 | $165.99 | https://dakotariggers.com/products/3m%E2%84%A2-dbi-sala%C2%AE-concrete-d-ring-anchor
 3M DBI-SALA | Roof anchors 2103676 | Roof anchor | OSHA 1910.140, OSHA 1926.502 |  |  | $56.5 | https://dakotariggers.com/products/3m%E2%84%A2-dbi-sala%C2%AE-reusable-hinged-roof-anchor-for-wood-metal-with-fastener-kit
 3M DBI-SALA | Beam anchors 2108406 | Beam clamp |  |  |  | $648.96 | https://dakotariggers.com/products/3m%E2%84%A2-dbi-sala%C2%AE-fixed-beam-anchor
@@ -140,7 +140,7 @@ Petzl | Eashook Open M043AA00 | Snap hook | CE EN 362, CE EN 12275 |  |  | $64.9
 FallTech | Carabiner 8450 | Carabiner | ANSI Z359.12-2009, OSHA 1926.502, OSHA 1910.66, CSA Z259.12-2016 |  | 130-425 | $ est. | https://www.falltech.com/product/8450/
 FallTech | Carabiner 8466A | Carabiner | ANSI Z359.12-2009, OSHA 1926.502, OSHA 1910.66 |  | 130-425 | $ est. | https://www.falltech.com/product/8466a/
 Werner | Carabiner A100304 | Carabiner | ANSI Z359.12-2019, OSHA 1910/1926 |  |  | $ est. | https://www.lawsonproducts.com/products/a100304-3-4in-gate-opening-aluminum-self-locking-carabiner-3600lb-gate-1648155
-Werner | Carabiner A100301 | Carabiner | ANSI Z359.12-2019, OSHA 1910/1926 |  |  | $ est. | https://www.lawsonproducts.com/products/a100301-3-4in-gate-opening-steel-self-locking-carabiner-3600lb-gate-1648153
+Werner | Carabiner A100301 | Carabiner | ANSI Z359.12-2019, OSHA 1910/1926 |  |  | $39.99 | https://www.lawsonproducts.com/products/a100301-3-4in-gate-opening-steel-self-locking-carabiner-3600lb-gate-1648153
 Werner | Carabiner A100303 | Carabiner |  |  |  | $ est. | https://www.lawsonproducts.com/products/a100303-2in-gate-opening-steel-self-locking-carabiner-3600lb-gate-1648154
 Guardian | Carabiner 01837 | Carabiner |  |  |  | $17.99 | https://www.mceachernandhutchins.com/p/0f5aa0fc-357a-4aa8-961c-0e75bdb865d5/9063140
 3M DBI-SALA | SafLok 2000112 | Carabiner |  |  |  | $101 | https://www.fallprotectionpros.com/products/dbi-sala-saflock-steel-carabiner-11-16
